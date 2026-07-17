@@ -127,6 +127,12 @@ STORAGES = {
         "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
     },
 }
+CSRF_TRUSTED_ORIGINS = [
+    "https://miracle-era-global-services-to-do-app.onrender.com",
+    
+]
+
+CORS_ALLOW_ALL_ORIGINS = True
 
 MEDIAURL = 'media/'
 MEDIAROOT = 'media'
